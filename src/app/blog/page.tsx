@@ -3,6 +3,8 @@ import Link from "next/link";
 import Image from "next/image";
 import BlogNewsletterForm from "./BlogNewsletterForm";
 
+const BASE_URL = "https://sprayfoaminsulationtelluride.com";
+
 export const metadata: Metadata = {
   title: "Insulation Tips & Guides | Telluride Thermal Blog",
   description:
@@ -19,11 +21,46 @@ export const metadata: Metadata = {
     description:
       "Expert insights on thermal performance, energy savings, and spray foam insulation for mountain architecture.",
   },
+  alternates: {
+    canonical: `${BASE_URL}/blog`,
+  },
+};
+
+const breadcrumbLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
+    { "@type": "ListItem", position: 2, name: "Blog", item: `${BASE_URL}/blog` },
+  ],
+};
+
+const blogLd = {
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "@id": `${BASE_URL}/blog#blog`,
+  name: "Telluride Thermal Blog",
+  description:
+    "Expert insights on high-altitude thermal performance, energy efficiency, ice dam prevention, and spray foam insulation for mountain homes in Telluride, CO.",
+  url: `${BASE_URL}/blog`,
+  publisher: {
+    "@type": "LocalBusiness",
+    "@id": `${BASE_URL}/#business`,
+    name: "Telluride Thermal",
+  },
 };
 
 export default function BlogPage() {
   return (
     <main className="max-w-7xl mx-auto px-6 py-12 md:py-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogLd) }}
+      />
       {/* Editorial Header */}
       <section className="mb-16">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 border-b border-outline-variant/15 pb-12">

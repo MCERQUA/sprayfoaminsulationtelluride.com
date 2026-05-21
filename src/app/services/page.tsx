@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 
+const BASE_URL = "https://sprayfoaminsulationtelluride.com";
+
 export const metadata: Metadata = {
   title: "Insulation Services | Spray Foam for Attics, Crawlspaces & Walls",
   description:
@@ -19,11 +21,135 @@ export const metadata: Metadata = {
     description:
       "The Architectural Shield — luxury spray foam solutions for high-altitude homes and commercial buildings in Telluride.",
   },
+  alternates: {
+    canonical: `${BASE_URL}/services`,
+  },
+};
+
+const provider = {
+  "@type": "LocalBusiness",
+  "@id": `${BASE_URL}/#business`,
+  name: "Telluride Thermal",
+};
+
+const areaServed = [
+  { "@type": "Place", name: "Telluride, CO" },
+  { "@type": "Place", name: "Mountain Village, CO" },
+  { "@type": "Place", name: "Placerville, CO" },
+  { "@type": "Place", name: "Ophir, CO" },
+  { "@type": "Place", name: "San Miguel County, CO" },
+];
+
+const services = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${BASE_URL}/services#attic-roof`,
+    serviceType: "Attic & Roof Spray Foam Insulation",
+    name: "Attic & Roof Insulation",
+    description:
+      "Prevent ice damming and heat loss where it matters most. High-R-value foam creates a continuous air barrier at the roofline.",
+    provider,
+    areaServed,
+    url: `${BASE_URL}/services`,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${BASE_URL}/services#crawlspace`,
+    serviceType: "Crawlspace Sealing",
+    name: "Crawlspace Sealing",
+    description:
+      "Moisture control starts at the ground level. Crawlspace sealing prevents rot and keeps floors warm through peak winter.",
+    provider,
+    areaServed,
+    url: `${BASE_URL}/services`,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${BASE_URL}/services#whole-wall`,
+    serviceType: "Whole-Wall Spray Foam Insulation",
+    name: "Whole-Wall Insulation",
+    description:
+      "Standard batting fails in thin mountain air. Spray foam expands into every crevice, creating a quiet, thermally-stable interior.",
+    provider,
+    areaServed,
+    url: `${BASE_URL}/services`,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${BASE_URL}/services#commercial-industrial`,
+    serviceType: "Commercial Industrial Insulation",
+    name: "Industrial Steel Buildings",
+    description:
+      "Commercial-grade foam prevents condensation in steel structures while providing superior climate control for large square footage.",
+    provider,
+    areaServed,
+    url: `${BASE_URL}/services`,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${BASE_URL}/services#multi-family`,
+    serviceType: "Multi-Family Insulation",
+    name: "Multi-Family Insulation",
+    description:
+      "Energy modeling for condos and apartment complexes. Optimized R-value per inch with fire-rated and HUD/Energy Star compliant options.",
+    provider,
+    areaServed,
+    url: `${BASE_URL}/services`,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${BASE_URL}/services#cold-storage`,
+    serviceType: "Cold Storage & Warehouse Insulation",
+    name: "Cold Storage & Warehousing",
+    description:
+      "Closed-cell systems serving as both vapor and thermal barriers. Stable temperatures for inventory, wine cellars, and mechanical rooms.",
+    provider,
+    areaServed,
+    url: `${BASE_URL}/services`,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${BASE_URL}/services#high-altitude-coatings`,
+    serviceType: "High-Altitude Protective Coatings",
+    name: "High-Altitude Coatings",
+    description:
+      "Specialized coatings engineered for the Telluride climate at 8,750ft+. Extreme durability for exposed insulation and roof systems against UV and barometric swings.",
+    provider,
+    areaServed,
+    url: `${BASE_URL}/services`,
+  },
+];
+
+const breadcrumbLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
+    { "@type": "ListItem", position: 2, name: "Services", item: `${BASE_URL}/services` },
+  ],
 };
 
 export default function ServicesPage() {
   return (
     <main className="pt-24 pb-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+      />
+      {services.map((s) => (
+        <script
+          key={s["@id"]}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }}
+        />
+      ))}
       {/* Hero Section */}
       <section className="max-w-7xl mx-auto px-6 mb-20 lg:mb-32">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
