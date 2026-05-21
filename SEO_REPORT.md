@@ -171,3 +171,39 @@ Date: 2026-05-21
 ---
 
 **Summary**: Site has solid on-page SEO fundamentals (metadata, OG tags, schema) and excellent technical setup (Next.js, Netlify, sitemap, robots.txt). Weaknesses are structural: missing blog post routes, weak internal linking, missing image asset, and no per-page canonicals. Internal linking expansion + blog post pages will unlock 20-30% traffic lift within 2-3 months.
+
+---
+
+## 9. Structured Data Update — 2026-05-21
+
+### Files Changed
+- `src/app/services/page.tsx` — added 7 `Service` schemas + `BreadcrumbList` + per-page canonical
+- `src/app/blog/page.tsx` — added `Blog` schema + `BreadcrumbList` + per-page canonical
+- `src/app/contact/page.tsx` — added `ContactPage` schema (with nested LocalBusiness ref) + `BreadcrumbList` + per-page canonical
+- `src/app/service-areas/page.tsx` — added regional-coverage `Service` schema + `BreadcrumbList` + per-page canonical
+- `src/app/tools/page.tsx` — added `WebApplication` schema (free calculator) + `BreadcrumbList` + per-page canonical
+
+`src/app/layout.tsx` was NOT modified — existing `LocalBusiness` JSON-LD is comprehensive and remains the single source of truth (referenced via `@id` from new per-page schemas).
+
+### Schema Types Added
+| Type | Pages |
+|---|---|
+| `Service` | services (7 entries: Attic & Roof, Crawlspace, Whole-Wall, Industrial Steel, Multi-Family, Cold Storage, High-Altitude Coatings), service-areas (1 regional-coverage Service) |
+| `BreadcrumbList` | services, blog, contact, service-areas, tools |
+| `Blog` | blog |
+| `ContactPage` | contact |
+| `WebApplication` | tools |
+
+All new schemas reference the existing root `LocalBusiness` via `"@id": "https://sprayfoaminsulationtelluride.com/#business"` for graph linkage.
+
+### Bonus: Per-Page Canonical Tags
+Item #2 in the Top Issues list (per-page canonicals) was also resolved on the same 5 edited pages. Home page canonical already correctly set in layout.tsx.
+
+### Data Omitted (deliberately — no real source in codebase)
+- **`FAQPage`** — no FAQ section exists anywhere in the site. Did NOT fabricate Q&A pairs.
+- **`BlogPosting`** — blog page references 5 article titles but all `<Link>` elements point to `/blog` (index). No individual post routes exist (`/blog/[slug]/page.tsx` is absent). Adding BlogPosting schemas with `@id` pointing at non-existent URLs would create broken structured data. Skipped per Issue #4 in §7 — should be added when blog post routes are implemented.
+- **`AggregateRating` / `Review`** — single testimonial from "Jameson W., Mountain Village Resident" exists on home page, but no source/platform attribution and no aggregate rating data. Skipped to avoid fabricating review counts.
+- **`Organization`** — intentionally not added as a separate node; the existing `LocalBusiness` already serves as the organizational identity and is the recommended pattern for single-location service businesses.
+
+### Validation
+All 12 new JSON-LD objects pass `JSON.stringify` → `JSON.parse` round-trip (verified via Node script). All `@type` values match Schema.org vocabulary. All URLs use the canonical `https://sprayfoaminsulationtelluride.com` base.
