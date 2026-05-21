@@ -3,6 +3,8 @@ import Link from "next/link";
 import Image from "next/image";
 import ContactFormClient from "./ContactFormClient";
 
+const BASE_URL = "https://sprayfoaminsulationtelluride.com";
+
 export const metadata: Metadata = {
   title: "Contact Us | Get a Free Spray Foam Insulation Quote",
   description:
@@ -17,11 +19,56 @@ export const metadata: Metadata = {
     description:
       "Get a free thermal assessment and quote for spray foam insulation in Telluride, CO.",
   },
+  alternates: {
+    canonical: `${BASE_URL}/contact`,
+  },
+};
+
+const breadcrumbLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
+    { "@type": "ListItem", position: 2, name: "Contact", item: `${BASE_URL}/contact` },
+  ],
+};
+
+const contactPageLd = {
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "@id": `${BASE_URL}/contact#contactpage`,
+  url: `${BASE_URL}/contact`,
+  name: "Contact Telluride Thermal",
+  description:
+    "Contact Telluride Thermal for a free spray foam insulation quote in Telluride, Mountain Village, and San Miguel County.",
+  mainEntity: {
+    "@type": "LocalBusiness",
+    "@id": `${BASE_URL}/#business`,
+    name: "Telluride Thermal",
+    telephone: "+1-970-555-8240",
+    email: "info@sprayfoaminsulationtelluride.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "674 Mountain Village Blvd",
+      addressLocality: "Telluride",
+      addressRegion: "CO",
+      postalCode: "81435",
+      addressCountry: "US",
+    },
+  },
 };
 
 export default function ContactPage() {
   return (
     <main className="pt-24 flex-grow">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageLd) }}
+      />
       {/* Hero Section */}
       <section className="relative py-20 px-6">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">

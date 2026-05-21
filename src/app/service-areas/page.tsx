@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 
+const BASE_URL = "https://sprayfoaminsulationtelluride.com";
+
 export const metadata: Metadata = {
   title: "Service Areas | Telluride & San Miguel County Insulation",
   description:
@@ -18,11 +20,55 @@ export const metadata: Metadata = {
     description:
       "Serving Telluride, Mountain Village, Placerville, Ophir, and the greater San Miguel County area.",
   },
+  alternates: {
+    canonical: `${BASE_URL}/service-areas`,
+  },
+};
+
+const breadcrumbLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
+    { "@type": "ListItem", position: 2, name: "Service Areas", item: `${BASE_URL}/service-areas` },
+  ],
+};
+
+const serviceAreaLd = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": `${BASE_URL}/service-areas#regional-coverage`,
+  serviceType: "Spray Foam Insulation",
+  name: "Spray Foam Insulation Service Areas",
+  description:
+    "Spray foam insulation services covering Telluride, Mountain Village, Placerville, Ophir, Sawpit, and the greater San Miguel County area in Colorado.",
+  provider: {
+    "@type": "LocalBusiness",
+    "@id": `${BASE_URL}/#business`,
+    name: "Telluride Thermal",
+  },
+  areaServed: [
+    { "@type": "Place", name: "Telluride, CO" },
+    { "@type": "Place", name: "Mountain Village, CO" },
+    { "@type": "Place", name: "Placerville, CO" },
+    { "@type": "Place", name: "Ophir, CO" },
+    { "@type": "Place", name: "Sawpit, CO" },
+    { "@type": "Place", name: "San Miguel County, CO" },
+  ],
+  url: `${BASE_URL}/service-areas`,
 };
 
 export default function ServiceAreasPage() {
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceAreaLd) }}
+      />
       {/* Hero Section */}
       <section className="relative pt-24 pb-32 px-6 overflow-hidden">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
