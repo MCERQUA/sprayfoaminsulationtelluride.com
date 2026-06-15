@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><title>Netlify Forms</title></head>
+<body>
+  <!-- Netlify form detection stubs -->
+  <form name="quote-request" netlify netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="quote-request" />
+    <input name="bot-field" />
+    <input type="text" name="name" />
+    <input type="tel" name="phone" />
+    <input type="email" name="email" />
+    <select name="service-area">
+      <option>Telluride Town</option>
+      <option>Mountain Village</option>
+      <option>Ophir / Rico</option>
+      <option>Ridgway / Ouray</option>
+    </select>
+    <textarea name="message"></textarea>
+    <button type="submit">Submit</button>
+  </form>
+
+  <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="contact" />
+    <input name="bot-field" />
+    <input type="text" name="name" />
+    <input type="email" name="email" />
+    <input type="tel" name="phone" />
+    <textarea name="message"></textarea>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
