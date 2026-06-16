@@ -3,6 +3,20 @@
 <head><meta charset="UTF-8" /><title>Netlify Forms</title></head>
 <body>
   <!-- Netlify form detection stubs -->
+  <form name="quote-home" netlify netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="quote-home" />
+    <input name="bot-field" />
+    <input type="text" name="name" />
+    <input type="tel" name="phone" />
+    <select name="service-area">
+      <option>Telluride Town</option>
+      <option>Mountain Village</option>
+      <option>Ophir / Rico</option>
+      <option>Ridgway / Ouray</option>
+    </select>
+    <button type="submit">Submit</button>
+  </form>
+
   <form name="quote-request" netlify netlify-honeypot="bot-field" hidden>
     <input type="hidden" name="form-name" value="quote-request" />
     <input name="bot-field" />
@@ -23,8 +37,12 @@
     <input type="hidden" name="form-name" value="contact" />
     <input name="bot-field" />
     <input type="text" name="name" />
-    <input type="email" name="email" />
     <input type="tel" name="phone" />
+    <select name="service-type">
+      <option>Residential</option>
+      <option>Commercial</option>
+      <option>Other</option>
+    </select>
     <textarea name="message"></textarea>
     <button type="submit">Submit</button>
   </form>

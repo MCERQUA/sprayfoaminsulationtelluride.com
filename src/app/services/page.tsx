@@ -409,7 +409,7 @@ export default function ServicesPage() {
           <div className="absolute inset-0 opacity-40">
             <Image
               alt="Dramatic close up of frozen mountain peak with sharp rock edges"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZfU8vT9X5ounCtwR8fq7E0Ob0HyNqpvNdeLtxrIk9LH3lseLVfPzkdJAT82GLN3OUkZRWrNH8bF1POsESPhsWqHfTbO4Nx2c6baJMboz8B-i7zdwXxZ17LKPF74tUVNZIQmlISd6Scneh6LHxSN8GMXUc8GPjhVLeWD3XYOcMG39o2JY75DP2F9ZV4lQKdOx5FQ0T8Lhmu2t75SxsvVM0zf2zrSQx33O3MOoaw1hjsn9YfwKyjoTPapN10P0YCwnssmXasgsxB14"
+              src="/images/telluride-mountain.jpg"
               fill
               className="object-cover"
             />
