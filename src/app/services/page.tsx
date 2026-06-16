@@ -170,7 +170,7 @@ export default function ServicesPage() {
             <div className="aspect-[4/5] rounded-lg overflow-hidden shadow-2xl relative z-10">
               <Image
                 alt="Modern architectural house in the snowy mountains with large glass windows"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFP-ZPIIwBSPPmR9zP5gSinmhiBg_N-8ZW33ad6aaDLTfTj-pIAkx_gcSdLh_i7FaOlKjAYTmDgxqdVrmWf2FH6TeFZ796GevKkade36inRjqrOLtvS3e1lUtpeqYieJ-nEWjSUfJeyt5aPyU0o5cx_VyN4-no4gHpWn8IrlJZyAM3iPfNb5hQVvrxQInfQ0zG-i-11k8azxZl3RlAPvs5Zat9z6i5vC4oIBkRQECByD2PnLWO9Giqvgv2gIm7zv8nmVa8xfkQDp4"
+                src="/images/mountain-home-interior.jpg"
                 fill
                 className="object-cover"
               />
@@ -331,7 +331,7 @@ export default function ServicesPage() {
             <div className="aspect-[16/9] relative">
               <Image
                 alt="Industrial steel building framework under construction with bright blue sky"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW-SSIi0En1-Ng7ZFyo0I5qPthQN4MMOJZ4CPvAOkNgj2fc5nvNVK7PAQ6w3JiDElnuAAp6568p4plQzuw5H5NkfHhi1a_yxmYR76-KELF4sTvdIInpZ2G2h69PFU7YfwkL5OBYjwZaWpncKal83HBWR6AhzwpN-yiI0RBALaNVDWApV78vRwO8OJQV1pkPBZjZ8ALR9CFig2uZMBz7OIK7ec-7xuwcaMJ_a1uczqmugopSy_IVvTu1aFpmtIwX7sjDFDMExkz8Tw"
+                src="/images/insulation-work.jpg"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
               />

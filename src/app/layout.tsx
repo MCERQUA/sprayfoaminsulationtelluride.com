@@ -88,7 +88,7 @@ const jsonLd = {
   description:
     "Precision-engineered spray foam insulation for high-altitude mountain architecture in Telluride, CO.",
   url: BASE_URL,
-  telephone: "+1-970-555-8240",
+  telephone: "+1-970-555-0100",
   email: "info@sprayfoaminsulationtelluride.com",
   address: {
     "@type": "PostalAddress",
@@ -97,6 +97,19 @@ const jsonLd = {
     addressRegion: "CO",
     postalCode: "81435",
     addressCountry: "US",
+  },
+  parentOrganization: {
+    "@type": "InsuranceAgency",
+    name: "Contractors Choice Agency",
+    telephone: "+18449675247",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "12220 E Riggs Road Suite #105",
+      addressLocality: "Chandler",
+      addressRegion: "AZ",
+      postalCode: "85249",
+      addressCountry: "US",
+    },
   },
   geo: {
     "@type": "GeoCoordinates",
@@ -134,7 +147,7 @@ const jsonLd = {
     "Thermal Audit",
   ],
   image: `${BASE_URL}/og-image.png`,
-  sameAs: [],
+  sameAs: ["https://sprayfoaminsulationtelluride.com"],
 };
 
 export default function RootLayout({
