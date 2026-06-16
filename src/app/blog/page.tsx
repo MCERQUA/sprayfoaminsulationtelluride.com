@@ -114,7 +114,7 @@ export default function BlogPage() {
               <Image
                 className="w-full h-full object-cover grayscale-[0.3] group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
                 alt="Modern luxury mountain home in Telluride at dusk with warm interior lights"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO0zuwNJg_FFLBerbJRu61nNH_nACtm9J1pPdNWMnv-LIzG8TJPedoSz2KeYKelQ6yJEGiMpkCO_w4WzVIDAGrBXk1JzSNHRAjCMrzENo0sIerLLJ4xMW94lQhpxgmQty5FwLfvtvtfzoRJc1oMkqFtKOoCQStZeWFTRvZL2ijpoaOK3P1p8qk8dyUSdN7Hj7yiqmpYRh6t8S-fcWYzEkHqMDibYKh7TaQSSK3pSkypk0WzK3R8XoQwL8Ppg7OBtiRwS5OD1N3-l4"
+                src="/images/hero-spray-foam.jpg"
                 fill
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
@@ -143,7 +143,7 @@ export default function BlogPage() {
                 <Image
                   className="w-full h-full object-cover grayscale-[0.5] group-hover:grayscale-0 transition-all duration-500"
                   alt="Close-up detail of high-quality closed cell spray foam insulation texture"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXrd_Pi61kxhEF5bcwJkZ83tVbcbs3z7oqXuBvsqMDxet4GRGsc25nWSCaD8E3ijjLpbQSAGj2dxJBuMONCmH-VoIbk9HAvu3AFATWmwXUwJfdeRV_pYgWNuF-JMpARg_Hj4qYhUAIopw81rJY4yJ5qkp7WEHYxPnHzqNGxzjpZms4yej24_g1aq-eEAz92VsK2rwH8eBzNlwgY6LP6ZNgw4TvVpV9yW6CG1RcPesbEOlINNSFFZZTJX6BRSmpfrqfB-WuhkF67yk"
+                  src="/images/telluride-mountain.jpg"
                   fill
                 />
               </div>
@@ -166,7 +166,7 @@ export default function BlogPage() {
                 <Image
                   className="w-full h-full object-cover grayscale-[0.5] group-hover:grayscale-0 transition-all duration-500"
                   alt="Modern architectural blueprint overlaying a thermal imaging map"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJmWO8fqdCe4piQf4oz4bvArI9OtimVUYJt_QbncM6O4Lnlt5RSqrg5k130a-QzjZp7OiRQt0FLqEDUR5eM8NHinh2feE4ZrA46YYZej99gW51-_6j9Tr_XFnCGbN7DwWGPFTEhtqMx5xRYWl7xUX6kjA3b-sIOiu-KACVal--73TYQ74p2S1lUT-A0Y275wES9P9uBaQWKh5UJcmYgQAyUk4xufSKAUbes0U9GNun6O7sMF6QqJJlEnXJZdXZhxFQtT4hN4Rd_ZI"
+                  src="/images/mountain-home-interior.jpg"
                   fill
                 />
               </div>
@@ -217,7 +217,7 @@ export default function BlogPage() {
               <Image
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 alt="Architectural section view of a luxury home under construction"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFE0fg4798Dz9hdKG6YKFX572SlFth31cUtXE_3Cr4i7QWfBJzxRZKsaMSkUXRwrHWW8a-7T3AiXmJj5YcTvkW_IhzpnJDytD6uwBt0BCDw0T8Hw2U_k8H7dF791_eYbGvN_xXReSRqoiQN4JgHMx6KVgGRR4tgJj2z9N6LQDifJQp7E97DHX69hgeLL6dGEqx_R6WSf9xAp-ANEZ9hy0BXHOtW_GYrvyoo11JQ_ujpBXVHzQMhk9ycwlTUvsfL25IoF4dgxhRZeE"
+                src="/images/insulation-work.jpg"
                 fill
               />
               <span className="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 text-[10px] font-black text-on-surface uppercase tracking-tighter">
@@ -245,7 +245,7 @@ export default function BlogPage() {
               <Image
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 alt="Clean industrial interior of a mechanical room in a modern mountain estate"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3gbXNyQ-TwMvQ5VH2EORt3GVP1PTTl3SkRIdSMII2DovLfkeaq4Qe2t_acqo1fQGU45ByuaUkXjVIsm_KNLexADM7UmGO0uRf5xhfSiO33vFzQ8oqyxx7Q8nVNq1Hzb1XrhUKfhVbcy3UBrjw-yMCMgxEV_7n1oniln1jXppibHr3jx5fha7NnYEGXcmWgWW0ShUhkJidAN0wshG4obZ8YLR31DUkaFfLbZxsNYAr5HOcgan2VN1MlgxN4Nf0Dxc_xpjAT_uQwyU"
+                src="/images/telluride-mountain.jpg"
                 fill
               />
               <span className="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 text-[10px] font-black text-on-surface uppercase tracking-tighter">
@@ -273,7 +273,7 @@ export default function BlogPage() {
               <Image
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 alt="Stunning mountain range peaks in Telluride during a crisp blue-sky winter day"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmif7Od6CQuBdMx_2P0Y_l_XVmjl-Ttc8qxftvJLWUsGE3SKY1qFECZ4tVW9sZ6P1Juj-rHZHx6gREWNPPbTjHGaV4i3jRfHXvkg9sXzLje0scYmYed3vD8JDbVaqMT9kj80QcHvBV2pZejc5hzJgKzaUZ8ZjPKCp3qNGulB_3uXTiEwTXknSypSaU-0CNGf_SYHXOYRbLzWJMW7MhZjU1Ggai5GdTyRrJHNIwUJ7-DNPxI7H0Qji9avEbGA9Ri8zm_fJsepK4S4E"
+                src="/images/mountain-home-interior.jpg"
                 fill
               />
               <span className="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 text-[10px] font-black text-on-surface uppercase tracking-tighter">
