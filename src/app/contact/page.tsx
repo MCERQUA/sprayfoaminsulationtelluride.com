@@ -151,7 +151,7 @@ export default function ContactPage() {
           <Image
             className="w-full h-full object-cover grayscale opacity-50 contrast-125"
             alt="Abstract stylized topographic map of telluride mountains"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBauR6amkcZPJzldDPBfTkFHFhfcQko0F0ZNknQo72ULQoQ6C61phvTJ9QqkB05bIbeAHyAycM1hWIbcD8rdy2ofearQzeRZkOUv-0iQgK_yk7vDrgpyZkl7H8fD0pS2jibnErX_sEbcFqgCiqpCjZ4J0EnxorhHXDaf_NY9Tfd9CjZXseaLWk_UvBN-BFZXPoPGcVxYOwUWKU0d4tZ3DQx1CJZIr4XScjNYqGGCcvS0RWNVR3j-jMQC4o6iF4L9GAOO6CKZFVcRG4"
+            src="/images/mountain-home-interior.jpg"
             fill
           />
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none">

@@ -30,7 +30,7 @@ export default function ToolsPageClient() {
             <div className="relative rounded-lg shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500 aspect-[4/3]">
               <Image
                 alt="Modern architectural blueprint on a clean desk with technical drawings"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjCf8gDHWcpxR3ND_w8-qsbjPrwcEkrk3eeFQ5rDX_ACwboR7sSq9rSFDPpGTILhOXQ-o5dJwFEf4luLTQLMVDrWkWjH6gC2s90KGeXzvoinORFlaJiryWPwMZrqTy4GgTNUSaGgc0g2W7f77WKRZqCmoirCAhXRhRtEcolkGo8WxLKRrwTdmOqUh6Bri4ETIvl9B-MTKcq-ZOBSaHYafdmmjoeagi0HJlXq6eqZbqLhCjdBQzA7ZWaRClacaMeyeXOBN42ycbd20"
+                src="/images/hero-spray-foam.jpg"
                 fill
                 className="object-cover rounded-lg"
               />

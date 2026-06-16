@@ -103,7 +103,7 @@ export default function ServiceAreasPage() {
             <div className="relative aspect-square rounded-xl overflow-hidden shadow-2xl">
               <Image
                 alt="Aerial view of Telluride Colorado mountain valley in winter"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTG8dg8mJ15lioBwfqZreCjAN3hGszCt1-5NaoqP3uNhPYmAF5hPgoAnik98Yl5S7ScU4j87K3-T23d2CKR1mrVpIhfgDE0iPkcjzp0Gp1eAthSYkQksj_LghDut6pfJsvc1ntg16UQG9-OLHGWdG7UzUQSFX7ZiZM7qDQpWkUZP8vQOyEOaP-nHH4msEg7HMWJTNzfQUU6UFMhzez9VbWcutvaNMShbzaEALy894t7Zb-e12txRiAzhoAGJMJGCivCOyH-Gjz2MU"
+                src="/images/telluride-mountain.jpg"
                 fill
                 className="object-cover"
               />
@@ -135,7 +135,7 @@ export default function ServiceAreasPage() {
               <Image
                 className="w-full h-full object-cover grayscale opacity-40"
                 alt="Stylized map showing mountainous terrain of San Miguel County"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuANqSZEhzL21zPTNJNzztVhqzPW6wqdBWkggvs3_WVROZEKAeo7LVOkab8ToWTjzM4WY-SGjQisLF9tex0YQQTy3Sr_XdJYBlIX4CjjI120P1OkqKpMkeQl0Fwu0blLUDY1L5VFWrxnmKC_5CFsavrrNcK8tlTje9J8HMCbEzAQYX7o-ZfJFAOopjT9UeWhrHIUaUQTFMt4AL2lcWX2ijt0tsyMlADlzTfb1kWtsj8FtCdfbCLSWlh_G99KUVDFPkFrO5g7Ks3gVLY"
+                src="/images/mountain-home-interior.jpg"
                 fill
               />
               {/* Floating Location Tags */}
@@ -230,7 +230,7 @@ export default function ServiceAreasPage() {
               <div className="relative rounded-xl overflow-hidden aspect-[4/5] shadow-2xl">
                 <Image
                   alt="Close up macro shot of closed-cell spray foam insulation texture"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmz4_c3AljGCfFPdgfuRprdYfgps3zAVgA5476nCzooebXNIFaVQGoNekduVLbhIJrh8bf5WF8_JxxUsf2aFnCStlWvnrpbkB4fSiEk_RfQsX3V675eB2snfR0VKdGtRdE-I7JYNrb8CDsWAsvmJogF1hxLsU9nhv7czX2hiMXJ8-g_3K49cdicMUUCW2mZZwT5YXPa8UeOLrdZmdKO0JPyBFFfPXhJs2SMGkRcFAXsKyDOCgF2XI_a_5yjPqCQ0Cwo8BoqFoprIM"
+                  src="/images/hero-spray-foam.jpg"
                   fill
                   className="object-cover"
                 />
