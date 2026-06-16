@@ -1,17 +1,87 @@
-"use client";
-
 import Link from "next/link";
 import Image from "next/image";
+
+const faqLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "How much does spray foam insulation cost in Telluride?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Spray foam insulation in Telluride typically costs $1.50–$3.50 per square foot for open-cell foam and $3.00–$7.00 per square foot for closed-cell foam. High-altitude homes in the San Juans often require closed-cell foam for superior vapor control, so most projects in Mountain Village and Telluride proper range from $4,000–$15,000 depending on square footage and complexity.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "What R-value do I need at 8,750 feet elevation?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "At Telluride's elevation of 8,750 feet, Colorado energy codes require a minimum R-49 for attics and R-21 for walls in Climate Zone 6. Closed-cell spray foam delivers R-6.5 to R-7 per inch, meaning just 3 inches achieves code compliance — with superior air sealing that fiberglass batting cannot match.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Does spray foam prevent ice dams?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. By creating an airtight thermal envelope at the roofline, spray foam eliminates the warm-air leakage that causes snow to melt unevenly and refreeze at the eaves. Most Telluride homeowners who switch from blown-in insulation to spray foam eliminate ice dams entirely within the first winter.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "How long does spray foam installation take?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "A typical residential project in Telluride takes one to three days depending on scope. Attic-only applications can often be completed in a single day, while whole-home envelopes for larger mountain estates may take two to three days. The foam reaches full cure in 24 hours, after which the space is ready for occupancy.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Is spray foam insulation worth it in a mountain home?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Absolutely. Mountain Village and Telluride homeowners consistently report 35–50% reductions in heating costs after installation. Spray foam also adds structural rigidity, reduces noise transmission, and prevents the moisture infiltration that causes rot and mold in high-altitude environments. Most projects pay for themselves in energy savings within 5–8 years.",
+      },
+    },
+  ],
+};
+
+const faqs = [
+  {
+    q: "How much does spray foam insulation cost in Telluride?",
+    a: "Spray foam insulation in Telluride typically costs $1.50–$3.50 per square foot for open-cell foam and $3.00–$7.00 per square foot for closed-cell foam. High-altitude homes in the San Juans often require closed-cell foam for superior vapor control, so most projects in Mountain Village and Telluride proper range from $4,000–$15,000 depending on square footage and complexity.",
+  },
+  {
+    q: "What R-value do I need at 8,750 feet elevation?",
+    a: "At Telluride's elevation of 8,750 feet, Colorado energy codes require a minimum R-49 for attics and R-21 for walls in Climate Zone 6. Closed-cell spray foam delivers R-6.5 to R-7 per inch, meaning just 3 inches achieves code compliance — with superior air sealing that fiberglass batting simply cannot match.",
+  },
+  {
+    q: "Does spray foam prevent ice dams?",
+    a: "Yes — spray foam is the single most effective solution for ice dam prevention in mountain climates. By creating an airtight thermal envelope at the roofline, spray foam eliminates the warm-air leakage that causes snow to melt unevenly and refreeze at the eaves. Most Telluride homeowners who switch from blown-in insulation to spray foam eliminate ice dams entirely within the first winter.",
+  },
+  {
+    q: "How long does spray foam installation take?",
+    a: "A typical residential project in Telluride takes one to three days depending on scope. Attic-only applications can often be completed in a single day, while whole-home envelopes for larger mountain estates may take two to three days. The foam reaches full cure in 24 hours, after which the space is safe to occupy.",
+  },
+  {
+    q: "Is spray foam insulation worth it in a mountain home?",
+    a: "Absolutely. Mountain Village and Telluride homeowners consistently report 35–50% reductions in heating costs after installation. Spray foam also adds structural rigidity, reduces noise transmission, and prevents the moisture infiltration that causes rot and mold in high-altitude environments. Most projects pay for themselves in energy savings within 5–8 years.",
+  },
+];
 
 export default function HomePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
+
       {/* Hero Section */}
       <section className="relative min-h-[751px] flex items-center overflow-hidden bg-surface">
         <div className="absolute inset-0 z-0">
           <Image
             alt="Interior of a modern mountain home under construction with high-precision white spray foam insulation"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCukRZuE_bWRNfNIWniAmYi4l-HOCUrczMAYFBIxqVBeDQhK9nTljv9yMCZ9VSkSBlKY6NVCa1N9kHEQk_N9yYUkdl5OjSqF4hwVPXcZ0aEO6mowCQwbpF0Orwdcf_AP-Pc-kYm1fv4FAj-3jd8iG7XOV92FZ6zdnTI1JzV243zkRIRFKLqOHGtFb9XCDc2a87cfR1tGW-Jf1pGy-AuNwP5ap3V35ozeTw-01nMbQlBf2cd7L6plaoefXv70fkI6p0mfFQ5NYz7v6k"
+            src="/images/hero-spray-foam.jpg"
             fill
             className="object-cover opacity-90"
             priority
@@ -22,7 +92,7 @@ export default function HomePage() {
           <div className="space-y-8">
             <div className="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-high rounded-full text-secondary font-semibold text-sm">
               <span className="material-symbols-outlined text-sm">location_on</span>
-              Serving Telluride & Mountain Village
+              Serving Telluride &amp; Mountain Village
             </div>
             <h1 className="font-headline font-black text-5xl md:text-7xl leading-[1.05] tracking-tight text-on-surface">
               Best <span className="text-primary">Spray Foam</span> Insulation in Telluride
@@ -39,7 +109,7 @@ export default function HomePage() {
                 Get a Free Quote
               </Link>
               <Link
-                href="tel:+19705558240"
+                href="tel:+19705550100"
                 className="bg-surface-container-highest text-on-surface px-8 py-4 rounded-full font-bold text-center border-2 border-transparent hover:border-primary/20 transition-all active:scale-95 flex items-center justify-center gap-2"
               >
                 <span className="material-symbols-outlined">call</span>
@@ -135,7 +205,7 @@ export default function HomePage() {
               <div className="relative aspect-video rounded-xl shadow-2xl overflow-hidden z-10">
                 <Image
                   alt="Stunning cinematic landscape of Telluride mountains in winter"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwd0d3ku920tiUsRA70DGcKCZNgF9wCs_0kOx9cs9jd0_of3ftbOvPiX2YEEZQtwvyXZB5EQwYQaLAuXh5-4gKFRoe-SZ8kAMGQyHFpK5aFPQR6tSygJhwSl4ut6087e1ktMs3pVzOcW6hWd8I0C1owj8nCsWuoyw6ja8lteZa3Z3r0K7aIoM6eDi1YcvrGwWKJ3feP5KX8BgnoTRmld7DPXMXJFjjqNtQjgstTfWVKJAgw479l2hlrbN8YE2eJNdYQhCycT4GUBY"
+                  src="/images/telluride-mountain.jpg"
                   fill
                   className="object-cover"
                 />
@@ -222,6 +292,28 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* FAQ Section */}
+      <section className="py-24 bg-surface-container-low" id="faq">
+        <div className="max-w-4xl mx-auto px-6">
+          <div className="mb-16 text-center">
+            <h2 className="font-headline font-extrabold text-4xl text-on-surface mb-4">
+              Spray Foam Insulation FAQs
+            </h2>
+            <p className="text-on-surface-variant text-lg">
+              Common questions from Telluride &amp; Mountain Village homeowners.
+            </p>
+          </div>
+          <div className="space-y-4">
+            {faqs.map((faq, i) => (
+              <div key={i} className="bg-surface-container-lowest rounded-xl p-8">
+                <h3 className="font-bold text-lg text-on-surface mb-3">{faq.q}</h3>
+                <p className="text-on-surface-variant leading-relaxed">{faq.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Quote Form / CTA Section */}
       <section className="py-24 bg-surface" id="quote">
         <div className="max-w-5xl mx-auto px-6">
@@ -241,11 +333,19 @@ export default function HomePage() {
                 </div>
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-2xl">
-                <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
+                <form
+                  className="space-y-4"
+                  data-netlify="true"
+                  name="quote-home"
+                  method="POST"
+                  action="/contact"
+                >
+                  <input type="hidden" name="form-name" value="quote-home" />
                   <div className="grid grid-cols-2 gap-4">
                     <div className="space-y-1">
                       <label className="text-xs font-bold uppercase text-on-surface-variant">Name</label>
                       <input
+                        name="name"
                         className="w-full bg-surface-container-low border-none rounded-lg p-3 focus:ring-2 focus:ring-primary/20 transition-all"
                         placeholder="John Doe"
                         type="text"
@@ -254,6 +354,7 @@ export default function HomePage() {
                     <div className="space-y-1">
                       <label className="text-xs font-bold uppercase text-on-surface-variant">Phone</label>
                       <input
+                        name="phone"
                         className="w-full bg-surface-container-low border-none rounded-lg p-3 focus:ring-2 focus:ring-primary/20 transition-all"
                         placeholder="970-000-0000"
                         type="tel"
@@ -262,19 +363,22 @@ export default function HomePage() {
                   </div>
                   <div className="space-y-1">
                     <label className="text-xs font-bold uppercase text-on-surface-variant">Service Area</label>
-                    <select className="w-full bg-surface-container-low border-none rounded-lg p-3 focus:ring-2 focus:ring-primary/20 transition-all">
+                    <select
+                      name="service-area"
+                      className="w-full bg-surface-container-low border-none rounded-lg p-3 focus:ring-2 focus:ring-primary/20 transition-all"
+                    >
                       <option>Telluride Town</option>
                       <option>Mountain Village</option>
                       <option>Ophir / Rico</option>
                       <option>Ridgway / Ouray</option>
                     </select>
                   </div>
-                  <Link
-                    href="/contact"
+                  <button
+                    type="submit"
                     className="w-full block text-center cta-gradient text-white font-black py-4 rounded-lg shadow-lg hover:brightness-110 active:scale-[0.98] transition-all"
                   >
                     Send Quote Request
-                  </Link>
+                  </button>
                 </form>
               </div>
             </div>
