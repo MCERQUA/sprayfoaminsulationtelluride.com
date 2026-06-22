@@ -97,8 +97,8 @@ export default function PrivacyPage() {
           </ul>
           <p>
             To exercise these rights, please contact us at{" "}
-            <a href="mailto:info@sprayfoaminsulationtelluride.com" className="text-primary underline">
-              info@sprayfoaminsulationtelluride.com
+            <a href="mailto:josh@contractorschoiceagency.com" className="text-primary underline">
+              josh@contractorschoiceagency.com
             </a>
             .
           </p>
@@ -136,11 +136,11 @@ export default function PrivacyPage() {
               <strong>Telluride Spray Foam Insulation</strong>
             </p>
             <p>123 Main Street, Telluride, CO 81435</p>
-            <p>Phone: 970-800-1234</p>
+            <p>Phone: 844-967-5247</p>
             <p>
               Email:{" "}
-              <a href="mailto:info@sprayfoaminsulationtelluride.com" className="text-primary underline">
-                info@sprayfoaminsulationtelluride.com
+              <a href="mailto:josh@contractorschoiceagency.com" className="text-primary underline">
+                josh@contractorschoiceagency.com
               </a>
             </p>
           </address>

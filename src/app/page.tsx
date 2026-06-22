@@ -109,7 +109,7 @@ export default function HomePage() {
                 Get a Free Quote
               </Link>
               <Link
-                href="tel:+19705550100"
+                href="tel:+18449675247"
                 className="bg-surface-container-highest text-on-surface px-8 py-4 rounded-full font-bold text-center border-2 border-transparent hover:border-primary/20 transition-all active:scale-95 flex items-center justify-center gap-2"
               >
                 <span className="material-symbols-outlined">call</span>
@@ -356,7 +356,7 @@ export default function HomePage() {
                       <input
                         name="phone"
                         className="w-full bg-surface-container-low border-none rounded-lg p-3 focus:ring-2 focus:ring-primary/20 transition-all"
-                        placeholder="970-000-0000"
+                        placeholder="844-967-5247"
                         type="tel"
                       />
                     </div>

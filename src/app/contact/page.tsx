@@ -8,7 +8,7 @@ const BASE_URL = "https://sprayfoaminsulationtelluride.com";
 export const metadata: Metadata = {
   title: "Contact Us | Get a Free Spray Foam Insulation Quote",
   description:
-    "Contact Telluride Thermal for a free spray foam insulation quote. Serving Telluride, Mountain Village, and San Miguel County. Call (970) 555-8240.",
+    "Contact Telluride Thermal for a free spray foam insulation quote. Serving Telluride, Mountain Village, and San Miguel County. Call 844-967-5247.",
   keywords: [
     "contact spray foam insulation Telluride",
     "get insulation quote Telluride CO",
@@ -45,8 +45,8 @@ const contactPageLd = {
     "@type": "LocalBusiness",
     "@id": `${BASE_URL}/#business`,
     name: "Telluride Thermal",
-    telephone: "+1-970-555-8240",
-    email: "info@sprayfoaminsulationtelluride.com",
+    telephone: "+1-844-967-5247",
+    email: "josh@contractorschoiceagency.com",
     address: {
       "@type": "PostalAddress",
       streetAddress: "674 Mountain Village Blvd",
@@ -94,11 +94,11 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="text-sm font-bold text-secondary uppercase tracking-widest">Immediate Inquiry</p>
-                    <p className="text-2xl font-black font-headline tracking-tight">(970) 555-8240</p>
+                    <p className="text-2xl font-black font-headline tracking-tight">844-967-5247</p>
                   </div>
                 </div>
                 <Link
-                  href="tel:+19705558240"
+                  href="tel:+18449675247"
                   className="primary-gradient text-white p-3 rounded-full opacity-0 group-hover:opacity-100 transition-all transform translate-x-2 group-hover:translate-x-0"
                 >
                   <span className="material-symbols-outlined">arrow_forward</span>

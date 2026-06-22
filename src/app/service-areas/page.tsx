@@ -264,10 +264,10 @@ export default function ServiceAreasPage() {
                 Book a Site Visit
               </Link>
               <Link
-                href="tel:+19705558240"
+                href="tel:+18449675247"
                 className="bg-transparent border-2 border-white/40 text-white px-10 py-5 rounded-full font-black text-lg hover:bg-white/10 transition-all"
               >
-                Call (970) 555-8240
+                Call 844-967-5247
               </Link>
             </div>
           </div>
@@ -277,7 +277,7 @@ export default function ServiceAreasPage() {
       {/* Sticky Call Now (Mobile) */}
       <div className="fixed bottom-8 right-8 z-[60] md:hidden">
         <Link
-          href="tel:+19705558240"
+          href="tel:+18449675247"
           className="w-16 h-16 primary-gradient rounded-full shadow-2xl flex items-center justify-center text-white"
           aria-label="Call now"
         >

@@ -17,7 +17,7 @@ export default function Footer() {
             <Link href="#" className="text-slate-400 hover:text-orange-500 transition-colors" aria-label="Website">
               <span className="material-symbols-outlined">public</span>
             </Link>
-            <Link href="mailto:info@sprayfoaminsulationtelluride.com" className="text-slate-400 hover:text-orange-500 transition-colors" aria-label="Email">
+            <Link href="mailto:josh@contractorschoiceagency.com" className="text-slate-400 hover:text-orange-500 transition-colors" aria-label="Email">
               <span className="material-symbols-outlined">mail</span>
             </Link>
           </div>
@@ -113,7 +113,7 @@ export default function Footer() {
           <div className="text-slate-500 space-y-2">
             <p className="flex items-center gap-2">
               <span className="material-symbols-outlined text-orange-600 text-sm">call</span>
-              (970) 555-8240
+              844-967-5247
             </p>
             <p className="flex items-center gap-2">
               <span className="material-symbols-outlined text-orange-600 text-sm">location_on</span>

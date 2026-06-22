@@ -88,8 +88,8 @@ const jsonLd = {
   description:
     "Precision-engineered spray foam insulation for high-altitude mountain architecture in Telluride, CO.",
   url: BASE_URL,
-  telephone: "+1-970-555-0100",
-  email: "info@sprayfoaminsulationtelluride.com",
+  telephone: "+1-844-967-5247",
+  email: "josh@contractorschoiceagency.com",
   address: {
     "@type": "PostalAddress",
     streetAddress: "674 Mountain Village Blvd",

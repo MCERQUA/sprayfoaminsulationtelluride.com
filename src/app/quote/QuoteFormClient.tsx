@@ -86,8 +86,8 @@ export default function QuoteFormClient() {
         </p>
         <p className="text-sm text-on-surface-variant">
           Need immediate assistance? Call us at{" "}
-          <a href="tel:9708001234" className="text-primary font-bold">
-            970-800-1234
+          <a href="tel:+18449675247" className="text-primary font-bold">
+            844-967-5247
           </a>
         </p>
       </div>
@@ -98,7 +98,7 @@ export default function QuoteFormClient() {
     <form className="space-y-6" onSubmit={handleSubmit}>
       {error && (
         <div className="bg-error/10 border border-error/20 rounded-lg p-4 text-sm text-error">
-          Something went wrong. Please try again or call us directly at 970-800-1234.
+          Something went wrong. Please try again or call us directly at 844-967-5247.
         </div>
       )}
 
@@ -138,7 +138,7 @@ export default function QuoteFormClient() {
             name="phone"
             required
             type="tel"
-            placeholder="970-555-0000"
+            placeholder="844-967-5247"
             className="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/20 transition-all"
           />
         </div>

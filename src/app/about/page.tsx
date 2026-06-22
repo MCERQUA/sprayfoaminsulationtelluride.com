@@ -77,11 +77,11 @@ export default function AboutPage() {
                 Get a Free Quote
               </Link>
               <Link
-                href="tel:9708001234"
+                href="tel:+18449675247"
                 className="bg-surface-container-highest text-on-surface px-8 py-4 rounded-full font-bold border-2 border-transparent hover:border-primary/20 transition-all flex items-center gap-2"
               >
                 <span className="material-symbols-outlined">call</span>
-                970-800-1234
+                844-967-5247
               </Link>
             </div>
           </div>
