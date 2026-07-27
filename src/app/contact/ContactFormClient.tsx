@@ -12,7 +12,7 @@ export default function ContactFormClient() {
     const data = Object.fromEntries(formData.entries());
 
     await Promise.allSettled([
-      fetch("/", {
+      fetch('/__forms.html', {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: new URLSearchParams(data as Record<string, string>).toString(),
