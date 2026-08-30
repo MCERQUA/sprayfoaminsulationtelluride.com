@@ -89,7 +89,7 @@ export default function AboutPage() {
             <div className="aspect-square rounded-xl overflow-hidden shadow-2xl relative">
               <Image
                 alt="Telluride spray foam insulation team at work on a mountain home"
-                src="/images/team.svg"
+                src="/images/team.jpg"
                 fill
                 className="object-cover"
               />
@@ -194,8 +194,8 @@ export default function AboutPage() {
           </div>
           <div className="relative aspect-square rounded-xl overflow-hidden shadow-2xl">
             <Image
-              alt="SPFA certification badge and credentials"
-              src="/images/certifications.svg"
+              alt="Closed-cell spray foam insulation applied between the roof rafters of a Telluride mountain home"
+              src="/images/spray-foam-detail.jpg"
               fill
               className="object-cover"
             />
