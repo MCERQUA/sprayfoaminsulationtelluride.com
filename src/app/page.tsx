@@ -259,39 +259,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Testimonial Section */}
-      <section className="py-24 bg-surface-container-highest/30">
-        <div className="max-w-4xl mx-auto px-6 text-center">
-          <div className="mb-10 inline-flex items-center justify-center w-20 h-20 rounded-full bg-white shadow-inner">
-            <span
-              className="material-symbols-outlined text-primary text-4xl"
-              style={{ fontVariationSettings: "'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24" }}
-            >
-              format_quote
-            </span>
-          </div>
-          <blockquote className="font-headline font-semibold text-3xl md:text-4xl text-on-surface italic leading-snug mb-10">
-            &quot;Telluride Thermal transformed our Mountain Village home. We saw a 40% drop in heating costs the first
-            winter and our floors are finally warm.&quot;
-          </blockquote>
-          <div className="flex flex-col items-center gap-2">
-            <div className="font-bold text-xl">Jameson W.</div>
-            <div className="text-primary font-medium tracking-wide uppercase text-sm">Mountain Village Resident</div>
-            <div className="flex gap-1 text-orange-500 mt-2">
-              {[1, 2, 3, 4, 5].map((i) => (
-                <span
-                  key={i}
-                  className="material-symbols-outlined"
-                  style={{ fontVariationSettings: "'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24" }}
-                >
-                  star
-                </span>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ Section */}
       <section className="py-24 bg-surface-container-low" id="faq">
         <div className="max-w-4xl mx-auto px-6">
