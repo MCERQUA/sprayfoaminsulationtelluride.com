@@ -92,7 +92,6 @@ const jsonLd = {
   email: "josh@contractorschoiceagency.com",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "674 Mountain Village Blvd",
     addressLocality: "Telluride",
     addressRegion: "CO",
     postalCode: "81435",
@@ -104,7 +103,7 @@ const jsonLd = {
     telephone: "+18449675247",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "12220 E Riggs Road Suite #105",
+      streetAddress: "12220 E Riggs Rd, Suite #104",
       addressLocality: "Chandler",
       addressRegion: "AZ",
       postalCode: "85249",

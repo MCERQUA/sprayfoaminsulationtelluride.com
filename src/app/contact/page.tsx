@@ -49,7 +49,6 @@ const contactPageLd = {
     email: "josh@contractorschoiceagency.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "674 Mountain Village Blvd",
       addressLocality: "Telluride",
       addressRegion: "CO",
       postalCode: "81435",
@@ -110,7 +109,7 @@ export default function ContactPage() {
                 <div className="bg-surface-container-low p-6 rounded-xl border-l-4 border-secondary">
                   <p className="text-xs font-bold text-on-surface-variant uppercase mb-4">Location</p>
                   <p className="font-bold leading-tight">
-                    674 Mountain Village Blvd<br />Telluride, CO 81435
+                    Telluride, CO 81435
                   </p>
                 </div>
                 <div className="bg-surface-container-low p-6 rounded-xl border-l-4 border-primary">

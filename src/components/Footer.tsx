@@ -117,7 +117,7 @@ export default function Footer() {
             </p>
             <p className="flex items-center gap-2">
               <span className="material-symbols-outlined text-orange-600 text-sm">location_on</span>
-              674 Mountain Village Blvd<br />Telluride, CO 81435
+              Telluride, CO 81435
             </p>
             <p className="flex items-center gap-2">
               <span className="material-symbols-outlined text-orange-600 text-sm">schedule</span>
