@@ -148,7 +148,7 @@ export default function BlogPage() {
                 />
               </div>
               <div className="flex gap-4">
-                <div className="thermal-indicator flex-shrink-0" style={{ background: "linear-gradient(to bottom, #005cae, #a04100)", width: "4px" }} />
+                <div className="thermal-indicator flex-shrink-0" style={{ background: "linear-gradient(to bottom, #e8a33d, #a04100)", width: "4px" }} />
                 <div>
                   <h3 className="text-xl font-headline font-bold group-hover:text-primary transition-colors mb-2">
                     Is Your Attic Winter-Ready?
@@ -171,7 +171,7 @@ export default function BlogPage() {
                 />
               </div>
               <div className="flex gap-4">
-                <div className="thermal-indicator flex-shrink-0" style={{ background: "linear-gradient(to bottom, #005cae, #a04100)", width: "4px" }} />
+                <div className="thermal-indicator flex-shrink-0" style={{ background: "linear-gradient(to bottom, #e8a33d, #a04100)", width: "4px" }} />
                 <div>
                   <h3 className="text-xl font-headline font-bold group-hover:text-primary transition-colors mb-2">
                     Top 5 Ways Spray Foam Saves Energy

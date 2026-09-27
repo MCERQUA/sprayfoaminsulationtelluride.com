@@ -198,7 +198,7 @@ export default function ServiceAreasPage() {
             <div className="order-2 lg:order-1 relative">
               <div
                 className="thermal-indicator absolute left-0 top-0 bottom-0"
-                style={{ background: "linear-gradient(to bottom, #005cae, #a04100)", width: "4px" }}
+                style={{ background: "linear-gradient(to bottom, #e8a33d, #a04100)", width: "4px" }}
               />
               <div className="pl-12 space-y-12">
                 <div>
