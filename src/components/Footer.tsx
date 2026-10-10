@@ -128,7 +128,7 @@ export default function Footer() {
       </div>
 
       <div className="mt-16 pt-8 border-t border-slate-200 dark:border-slate-800 text-center text-slate-400">
-        <p>© {new Date().getFullYear()} Telluride Thermal. Built for the Architectural Shield.</p>
+        <p>© {new Date().getFullYear()} Telluride Thermal · A Contractors Choice Agency company. Built for the Architectural Shield.</p>
         <div className="flex justify-center gap-6 mt-4">
           <Link className="text-xs hover:text-orange-500" href="#">
             Privacy Policy
