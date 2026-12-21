@@ -72,7 +72,7 @@ export default function ContactFormClient() {
           <input
             name="phone"
             className="w-full bg-surface-container-low border-none rounded-lg p-4 focus:bg-surface-container-highest focus:ring-0 transition-all border-b-2 border-transparent focus:border-primary"
-            placeholder="844-967-5247"
+            placeholder="Your phone number"
             type="tel"
           />
         </div>

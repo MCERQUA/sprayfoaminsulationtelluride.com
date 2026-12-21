@@ -84,12 +84,6 @@ export default function QuoteFormClient() {
           Thank you! We&apos;ll review your project details and reach out within one business day with a customized
           estimate for your mountain home.
         </p>
-        <p className="text-sm text-on-surface-variant">
-          Need immediate assistance? Call us at{" "}
-          <a href="tel:+18449675247" className="text-primary font-bold">
-            844-967-5247
-          </a>
-        </p>
       </div>
     );
   }
@@ -98,7 +92,7 @@ export default function QuoteFormClient() {
     <form className="space-y-6" onSubmit={handleSubmit}>
       {error && (
         <div className="bg-error/10 border border-error/20 rounded-lg p-4 text-sm text-error">
-          Something went wrong. Please try again or call us directly at 844-967-5247.
+          Something went wrong. Please try again.
         </div>
       )}
 
@@ -138,7 +132,7 @@ export default function QuoteFormClient() {
             name="phone"
             required
             type="tel"
-            placeholder="844-967-5247"
+            placeholder="Your phone number"
             className="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/20 transition-all"
           />
         </div>

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import QuoteFormClient from "./QuoteFormClient";
 
 const BASE_URL = "https://sprayfoaminsulationtelluride.com";
@@ -92,18 +91,6 @@ export default function QuotePage() {
               </p>
             </div>
             <QuoteFormClient />
-          </div>
-
-          {/* Or Call */}
-          <div className="mt-10 text-center space-y-3">
-            <p className="text-on-surface-variant font-medium">Prefer to talk? Call us directly:</p>
-            <Link
-              href="tel:+18449675247"
-              className="inline-flex items-center gap-3 bg-surface-container-low px-8 py-4 rounded-full font-bold text-on-surface hover:bg-surface-container-high transition-all"
-            >
-              <span className="material-symbols-outlined text-primary">call</span>
-              844-967-5247
-            </Link>
           </div>
         </div>
       </section>

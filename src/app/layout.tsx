@@ -88,8 +88,6 @@ const jsonLd = {
   description:
     "Precision-engineered spray foam insulation for high-altitude mountain architecture in Telluride, CO.",
   url: BASE_URL,
-  telephone: "+1-844-967-5247",
-  email: "josh@contractorschoiceagency.com",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Telluride",
@@ -100,7 +98,6 @@ const jsonLd = {
   parentOrganization: {
     "@type": "InsuranceAgency",
     name: "Contractors Choice Agency",
-    telephone: "+18449675247",
     address: {
       "@type": "PostalAddress",
       streetAddress: "12220 E Riggs Rd, Suite #104",
