@@ -18,7 +18,7 @@ export default function ContactFormClient() {
         body: new URLSearchParams(data as Record<string, string>).toString(),
       }),
       fetch(
-        "https://josh.jam-bot.com/social-api/api/leads/webhook/netlify?tenant=josh&site=sprayfoaminsulationtelluride",
+        "https://josh.jam-bot.com/social-api/api/leads/webhook/netlify?tenant=josh&site=sprayfoaminsulationtelluride.com",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

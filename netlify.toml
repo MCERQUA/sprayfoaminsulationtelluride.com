@@ -8,11 +8,11 @@
 [[notifications]]
   event = "submission_created"
   type = "outgoing_webhook"
-  url = "https://josh.jam-bot.com/social-api/api/leads/webhook/netlify?tenant=josh&site=sprayfoaminsulationtelluride"
+  url = "https://josh.jam-bot.com/social-api/api/leads/webhook/netlify?tenant=josh&site=sprayfoaminsulationtelluride.com"
   form_id = "contact"
 
 [[notifications]]
   event = "submission_created"
   type = "outgoing_webhook"
-  url = "https://josh.jam-bot.com/social-api/api/leads/webhook/netlify?tenant=josh&site=sprayfoaminsulationtelluride"
+  url = "https://josh.jam-bot.com/social-api/api/leads/webhook/netlify?tenant=josh&site=sprayfoaminsulationtelluride.com"
   form_id = "quote-home"
