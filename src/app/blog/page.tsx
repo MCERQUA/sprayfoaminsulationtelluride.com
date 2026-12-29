@@ -177,7 +177,7 @@ export default function BlogPage() {
                     Top 5 Ways Spray Foam Saves Energy
                   </h3>
                   <p className="text-sm text-on-surface-variant line-clamp-2">
-                    Lowering utility costs by up to 40% through airtight precision sealing.
+                    Lowering utility costs through airtight precision sealing.
                   </p>
                 </div>
               </div>

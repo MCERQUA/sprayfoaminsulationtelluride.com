@@ -94,7 +94,7 @@ export default function ServiceAreasPage() {
               </Link>
               <div className="flex items-center gap-4 px-6 py-4 bg-surface-container-low rounded-full">
                 <span className="material-symbols-outlined text-secondary">verified</span>
-                <span className="font-label font-semibold text-sm">Certified Local Specialists</span>
+                <span className="font-label font-semibold text-sm">Local Specialists</span>
               </div>
             </div>
           </div>

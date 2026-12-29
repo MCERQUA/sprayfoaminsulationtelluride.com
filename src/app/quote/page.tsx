@@ -35,8 +35,8 @@ const benefits = [
   },
   {
     icon: "verified_user",
-    title: "Licensed & Insured",
-    desc: "Fully licensed, bonded, and insured for residential and commercial work.",
+    title: "Free Thermal Assessment",
+    desc: "We&apos;ll show you exactly where you&apos;re losing heat.",
   },
   {
     icon: "handshake",

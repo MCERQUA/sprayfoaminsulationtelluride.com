@@ -42,7 +42,7 @@ const faqLd = {
       name: "Is spray foam insulation worth it in a mountain home?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Absolutely. Mountain Village and Telluride homeowners consistently report 35–50% reductions in heating costs after installation. Spray foam also adds structural rigidity, reduces noise transmission, and prevents the moisture infiltration that causes rot and mold in high-altitude environments. Most projects pay for themselves in energy savings within 5–8 years.",
+        text: "Absolutely. Spray foam adds structural rigidity, reduces noise transmission, and prevents the moisture infiltration that causes rot and mold in high-altitude environments.",
       },
     },
   ],
@@ -67,7 +67,7 @@ const faqs = [
   },
   {
     q: "Is spray foam insulation worth it in a mountain home?",
-    a: "Absolutely. Mountain Village and Telluride homeowners consistently report 35–50% reductions in heating costs after installation. Spray foam also adds structural rigidity, reduces noise transmission, and prevents the moisture infiltration that causes rot and mold in high-altitude environments. Most projects pay for themselves in energy savings within 5–8 years.",
+    a: "Absolutely. Spray foam adds structural rigidity, reduces noise transmission, and prevents the moisture infiltration that causes rot and mold in high-altitude environments.",
   },
 ];
 
@@ -203,12 +203,6 @@ export default function HomePage() {
                   className="object-cover"
                 />
               </div>
-              <div className="absolute -bottom-6 -right-6 glass-panel p-8 rounded-xl shadow-xl z-20 hidden md:block border border-white/20">
-                <div className="text-primary font-black text-4xl">45%</div>
-                <div className="text-sm font-bold uppercase tracking-widest text-on-surface-variant">
-                  Avg. Energy Savings
-                </div>
-              </div>
             </div>
             <div className="lg:col-span-5 space-y-8">
               <h2 className="font-headline font-extrabold text-4xl leading-tight">Why Choose Us in Telluride?</h2>
@@ -227,7 +221,7 @@ export default function HomePage() {
                   <div>
                     <h4 className="font-bold text-xl mb-1">Local Reliability</h4>
                     <p className="text-on-surface-variant">
-                      Born and raised in the San Juans. We know the terrain and the building codes.
+                      We know the terrain and the building codes.
                     </p>
                   </div>
                 </div>
@@ -289,7 +283,7 @@ export default function HomePage() {
                   <div className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center">
                     <span className="material-symbols-outlined">verified_user</span>
                   </div>
-                  <span className="text-sm font-medium">Licensed, Bonded, and Insured</span>
+                  <span className="text-sm font-medium">Free thermal assessment</span>
                 </div>
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-2xl">

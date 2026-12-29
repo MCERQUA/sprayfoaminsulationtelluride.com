@@ -395,8 +395,8 @@ export default function ServicesPage() {
                 <p className="text-xs font-bold text-slate-500 uppercase mt-1">Per Inch Rating</p>
               </div>
               <div className="bg-white p-6 rounded shadow-sm">
-                <p className="text-4xl font-black text-secondary font-headline">0%</p>
-                <p className="text-xs font-bold text-slate-500 uppercase mt-1">Air Leakage</p>
+                <p className="text-4xl font-black text-secondary font-headline">2-in-1</p>
+                <p className="text-xs font-bold text-slate-500 uppercase mt-1">Insulation &amp; air barrier</p>
               </div>
             </div>
           </div>
