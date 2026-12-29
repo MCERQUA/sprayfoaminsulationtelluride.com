@@ -95,7 +95,7 @@ export default function HomePage() {
               Serving Telluride &amp; Mountain Village
             </div>
             <h1 className="font-headline font-black text-5xl md:text-7xl leading-[1.05] tracking-tight text-on-surface">
-              Best <span className="text-primary">Spray Foam</span> Insulation in Telluride
+              <span className="text-primary">Spray Foam</span> Insulation in Telluride
             </h1>
             <p className="text-lg md:text-xl text-on-surface-variant max-w-xl leading-relaxed">
               Precision-engineered thermal protection for high-altitude architecture. We create airtight seals that
